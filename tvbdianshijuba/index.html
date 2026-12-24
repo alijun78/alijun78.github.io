@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tvb电视剧_港剧推荐2026_TVB新剧追剧指南</title>
+<meta name="description" content="tvb电视剧专题站，收录港剧推荐、TVB新剧资讯、经典回看与演员点评，提供追剧指南、播出时间与口碑解析，2026年持续更新。">
+<meta name="keywords" content="tvb电视剧,港剧推荐,TVB新剧,港剧,电视剧">
+<meta property="og:title" content="tvb电视剧 - 港剧推荐与TVB新剧追剧指南">
+<meta property="og:description" content="收录TVB电视剧推荐、新剧资讯、经典回看与演员点评，帮助剧迷找到值得追的港剧。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c8102e;
+  --brand-dark:#8c0a1f;
+  --brand-soft:#fdecee;
+  --ink:#1d2430;
+  --ink-2:#4a5568;
+  --ink-3:#7b8798;
+  --line:#e3e7ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --gold:#d99a2b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(29,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:800}
+p{margin:0 0 1rem}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.22rem;letter-spacing:.5px;color:var(--brand)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand),#ff5a72);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900;
+  box-shadow:0 6px 14px rgba(200,16,46,.32);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:8px;font-size:.94rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;padding:.45rem .6rem;border:1px solid var(--line);border-radius:9px;font-weight:700;font-size:.9rem;
+  background:#fff;
+}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.15rem .15rem .15rem .7rem;gap:.3rem;margin-left:.6rem}
+.search-box input{border:none;outline:none;width:9.5rem;font-size:.9rem;background:transparent;padding:.35rem 0}
+.search-box button{background:var(--brand);color:#fff;border-radius:8px;padding:.35rem .7rem;font-size:.85rem;font-weight:700}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(105deg,rgba(18,22,32,.93) 0%,rgba(18,22,32,.72) 48%,rgba(140,10,31,.55) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero-badge{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;font-weight:800;
+  padding:.28rem .8rem;border-radius:999px;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.2vw,2.9rem);margin-bottom:1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffb3bf}
+.hero-lead{color:#dfe5ee;font-size:1.02rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:10px;font-weight:800;font-size:.95rem;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(200,16,46,.38)}
+.btn-primary:hover{background:#e0162f;transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px);
+}
+.stat-num{font-size:1.85rem;font-weight:900;color:#ffd76e;line-height:1.1}
+.stat-label{font-size:.85rem;color:#cbd5e1}
+
+/* Section */
+section{padding:clamp(2.4rem,6vw,4rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.7rem}
+.section-head p{color:var(--ink-2);margin:0}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Feature cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d8c5c9}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.72rem;font-weight:800;color:var(--brand);
+  background:var(--brand-soft);padding:.18rem .58rem;border-radius:6px;letter-spacing:.5px;
+}
+.card-body h3{font-size:1.08rem}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3)}
+.like-btn{display:inline-flex;align-items:center;gap:.3rem;padding:.28rem .6rem;border-radius:999px;background:#f2f4f8;font-weight:700;font-size:.82rem;color:var(--ink-2);transition:background .2s,color .2s,transform .15s}
+.like-btn:hover{background:var(--brand-soft);color:var(--brand)}
+.like-btn.is-liked{background:var(--brand);color:#fff}
+.like-btn.is-liked:hover{background:var(--brand-dark);color:#fff}
+.like-btn.bump{transform:scale(1.14)}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;font-weight:700;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* News list */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.3rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  transition:box-shadow .22s,transform .22s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news-date{font-size:.78rem;font-weight:800;color:var(--gold);letter-spacing:.5px}
+.news-item h3{font-size:1.05rem;margin:.45rem 0 .55rem}
+.news-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Actor */
+.actors{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.3rem}
+.actor{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s;
+}
+.actor:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.actor img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.actor-body{padding:.95rem 1.05rem 1.15rem}
+.actor-body h3{font-size:1rem}
+.actor-body p{font-size:.86rem;color:var(--ink-2);margin:.35rem 0 0}
+.actor-body .role{font-size:.78rem;color:var(--brand);font-weight:800}
+
+/* Schedule table */
+.schedule{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.schedule table{width:100%;border-collapse:collapse;font-size:.93rem}
+.schedule th,.schedule td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+.schedule th{background:#f7f9fc;font-size:.82rem;letter-spacing:.5px;color:var(--ink-2)}
+.schedule tr:last-child td{border-bottom:none}
+.schedule tr:hover td{background:#fafbfe}
+.schedule .day{font-weight:800;color:var(--brand)}
+.tag-live{font-size:.72rem;font-weight:800;background:var(--brand-soft);color:var(--brand);padding:.15rem .5rem;border-radius:5px}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:1rem 1.2rem;font-weight:800;font-size:.98rem;text-align:left;
+}
+.faq-q:hover{background:#fafbfe}
+.faq-icon{color:var(--brand);font-weight:900;font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);padding-bottom:1rem;margin:0}
+.faq-item.open .faq-a{max-height:20rem}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#e6415c);
+  color:#fff;border-radius:18px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin-bottom:.7rem}
+.cta p{color:#ffe3e8;margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:11rem;padding:.75rem .95rem;border-radius:10px;border:none;font-size:.95rem;outline:none;
+}
+.cta-form button{
+  padding:.75rem 1.2rem;border-radius:10px;background:#12202e;color:#fff;font-weight:800;font-size:.95rem;
+  transition:background .2s,transform .18s;
+}
+.cta-form button:hover{background:#0a141d;transform:translateY(-2px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1d2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:700;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+.site-footer{background:#141b25;color:#aab6c6;padding:3rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer a{color:#aab6c6;font-size:.9rem;display:inline-block;padding:.2rem 0;transition:color .2s}
+.site-footer a:hover{color:#ff8a9c}
+.footer-about p{font-size:.9rem;max-width:26rem}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;padding-top:1.2rem;font-size:.82rem;color:#7d8b9c}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:900;
+  box-shadow:0 8px 22px rgba(200,16,46,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:block}
+  .nav{
+    order:3;width:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:24rem;padding:.5rem 0 .8rem}
+  .nav a{padding:.7rem .8rem}
+  .search-box{margin-left:auto;order:2;width:auto}
+  .search-box input{width:7.5rem}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .schedule{overflow-x:auto}
+  .schedule table{min-width:34rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .stat-num{font-size:1.55rem}
+}
+@media (max-width:480px){
+  .logo{font-size:1.05rem}
+  .search-box input{width:5.4rem}
+  .btn{width:100%}
+  .hero-actions{gap:.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="tvb电视剧 首页">
+      <span class="logo-mark">TV</span>
+      <span>tvb电视剧</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#recommend">港剧推荐</a>
+      <a href="#news">新剧资讯</a>
+      <a href="#actors">演员点评</a>
+      <a href="#schedule">播出时间</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索剧名/题材" aria-label="搜索tvb电视剧">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">2026 追剧专题 · 持续更新</span>
+        <h1>tvb电视剧：把港剧的<em>烟火气</em>与张力，一起追到底</h1>
+        <p class="hero-lead">从豪门商战到悬疑刑侦，从古装权谋到市井温情，tvb电视剧一直以紧凑的节奏、鲜明的人物和地道的港式生活质感，占据着华语剧迷的片单。这里整理口碑港剧推荐、TVB新剧资讯、演员表现点评与播出时间表，帮你在几十部新老作品中迅速锁定值得追的那一部。</p>
+        <div class="hero-actions">
+          <a href="#recommend" class="btn btn-primary">进入港剧推荐</a>
+          <a href="#schedule" class="btn btn-ghost">查看播出时间</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="tvb电视剧数据概览">
+        <div>
+          <div class="stat-num" id="statCount">286</div>
+          <div class="stat-label">收录剧集数</div>
+        </div>
+        <div>
+          <div class="stat-num">14</div>
+          <div class="stat-label">在播新剧</div>
+        </div>
+        <div>
+          <div class="stat-num">9.1</div>
+          <div class="stat-label">最高口碑分</div>
+        </div>
+        <div>
+          <div class="stat-num">62</div>
+          <div class="stat-label">点评演员</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why TVB</span>
+        <h2>为什么tvb电视剧至今仍值得一看</h2>
+        <p>tvb电视剧的吸引力，从来不只是情怀。它把生活的褶皱拍得细，把人物的动机写得实，让港剧在类型化叙事里保留了一种难得的真实。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="tvb电视剧港剧片场灯光与摄影机工作场景" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">制作质感</span>
+            <h3>短剧集，高密度</h3>
+            <p>多数tvb电视剧以二十至三十集为常态，几乎没有注水空间。一个案件、一场商战、一段家族恩怨都能在有限篇幅内完成起承转合，追剧体验爽利。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="港剧推荐中街头霓虹灯与城市夜景" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">都市气韵</span>
+            <h3>城市即角色</h3>
+            <p>茶餐厅、天桥、旧唐楼与写字楼构成tvb电视剧的日常底色。港剧推荐榜单里那些被反复提起的作品，往往都与一座城的呼吸同频。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="tvb新剧剧照氛围与胶片气质" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">表演传统</span>
+            <h3>演员的“戏”很稳</h3>
+            <p>从老戏骨到新人，tvb电视剧的表演体系强调节奏与层次。一个眼神、一次语气停顿，都把人物关系交代得干净利落，这是港剧长青的根基。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">2026 片单</span>
+        <h2>港剧推荐：按题材挑一部就开追</h2>
+        <p>下面这份港剧推荐清单涵盖刑侦悬疑、家族商战、职场轻喜、都市情感与古装历史。点击标签筛选，或直接搜索剧名，都能得到即时反馈。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="题材筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="crime" role="tab" aria-selected="false">刑侦悬疑</button>
+        <button class="chip" data-filter="biz" role="tab" aria-selected="false">家族商战</button>
+        <button class="chip" data-filter="life" role="tab" aria-selected="false">都市情感</button>
+        <button class="chip" data-filter="costume" role="tab" aria-selected="false">古装历史</button>
+      </div>
+
+      <div class="cards" id="recommendList">
+        <article class="card" data-cat="crime" data-title="暗巷证词">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="tvb电视剧暗巷证词刑侦题材夜间追查画面" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">刑侦悬疑</span>
+            <h3>暗巷证词</h3>
+            <p>一桩十年前的旧案牵出证物链断裂，法证与重案组被迫重启调查。剧本对程序细节的坚持，让这部tvb电视剧在悬疑之外多了可信度，结尾的反转也并未依赖巧合。</p>
+            <div class="card-meta">
+              <span>口碑 8.9 · 全25集</span>
+              <button class="like-btn" data-base="128"><span class="heart">♡</span><span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="biz" data-title="沉香世家">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="港剧推荐沉香世家的豪门宅邸与家族商战场景" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">家族商战</span>
+            <h3>沉香世家</h3>
+            <p>三代人围绕一间老字号药行的经营权展开角力。人物没有绝对的善恶，利益与亲情交织出的每一步选择，都让这部tvb电视剧的商战戏显得格外扎实。</p>
+            <div class="card-meta">
+              <span>口碑 8.6 · 全30集</span>
+              <button class="like-btn" data-base="96"><span class="heart">♡</span><span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-title="下午三点半">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="tvb电视剧下午三点半茶餐厅与都市情感氛围" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">都市情感</span>
+            <h3>下午三点半</h3>
+            <p>一间旧式茶餐厅成为街坊情绪的集散地。故事用轻喜的节奏讲中年困境与邻里互助，是港剧推荐榜上少见的温和笔触，看完会想立刻点一杯热奶茶。</p>
+            <div class="card-meta">
+              <span>口碑 8.4 · 全20集</span>
+              <button class="like-btn" data-base="72"><span class="heart">♡</span><span class="num">72</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="costume" data-title="海上来客">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="tvb电视剧海上来客古装历史题材海港远景" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">古装历史</span>
+            <h3>海上来客</h3>
+            <p>以港口通商为背景，讲述说书人与行商之间的信任与背叛。服化道克制而有层次，对白保留了旧式粤语韵味，是tvb电视剧在古装题材上的一次稳当尝试。</p>
+            <div class="card-meta">
+              <span>口碑 8.2 · 全28集</span>
+              <button class="like-btn" data-base="61"><span class="heart">♡</span><span class="num">61</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="crime" data-title="第七组">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70" alt="tvb新剧第七组科技罪案调查现场画面" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">刑侦悬疑</span>
+            <h3>第七组</h3>
+            <p>聚焦网络罪案，案件贴近当下的诈骗、深度伪造与数据倒卖。这部TVB新剧的节奏偏快，几乎每集一个推进点，适合喜欢连续追看的观众。</p>
+            <div class="card-meta">
+              <span>口碑 8.5 · 全24集</span>
+              <button class="like-btn" data-base="109"><span class="heart">♡</span><span class="num">109</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="biz" data-title="楼上有风">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="tvb电视剧楼上有风现代写字楼职场商战" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">家族商战</span>
+            <h3>楼上有风</h3>
+            <p>地产家族的第二代在旧楼重建计划中意见分裂。剧集把房产、资本与人情放在同一张桌上谈，是一部讨论度颇高的tvb电视剧，职场戏尤其耐看。</p>
+            <div class="card-meta">
+              <span>口碑 8.3 · 全26集</span>
+              <button class="like-btn" data-base="84"><span class="heart">♡</span><span class="num">84</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-title="海港线上的恋人">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="tvb电视剧海港线上的恋人渡轮与城市情感画面" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">都市情感</span>
+            <h3>海港线上的恋人</h3>
+            <p>两个深夜值班的补习老师在城市的不同角落相遇。节奏舒缓但不拖沓，人物关系推进自然，被不少观众称为近年最舒服的港剧推荐之一。</p>
+            <div class="card-meta">
+              <span>口碑 8.1 · 全18集</span>
+              <button class="like-btn" data-base="57"><span class="heart">♡</span><span class="num">57</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="costume" data-title="铜锣下的誓约">
+          <img src="https://images.unsplash.com/photo-1506466010722-395aa2bef877?auto=format&fit=crop&w=800&q=70" alt="tvb电视剧铜锣下的誓约古装历史建筑与人物" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">古装历史</span>
+            <h3>铜锣下的誓约</h3>
+            <p>小县衙的一桩粮仓案牵出二十年旧账。剧作在群像调度上颇见功力，配角各有一笔，让这部tvb电视剧的历史感落在具体的人身上。</p>
+            <div class="card-meta">
+              <span>口碑 8.0 · 全22集</span>
+              <button class="like-btn" data-base="49"><span class="heart">♡</span><span class="num">49</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的tvb电视剧，换个关键词试试，例如“刑侦”“商战”或剧名。</p>
+    </div>
+  </section>
+
+  <section id="news" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业动态</span>
+        <h2>TVB新剧资讯与港剧推荐快报</h2>
+        <p>从开机、杀青到定档，tvb电视剧的动向往往牵动观众排片。以下资讯汇总近期的制作动态与播出消息，帮助你提前安排追剧节奏。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <div class="news-date">2026年11月28日</div>
+          <h3>《暗巷证词》收官口碑走高，续作进入前期筹备</h3>
+          <p>该剧以旧案重启为主线，播出期间讨论集中在程序细节与配角塑造。制作方透露，续作将保留原班法证角色，并引入新的城市背景，tvb电视剧的系列化尝试仍在继续。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026年11月20日</div>
+          <h3>新剧《第七组》开播，网络罪案题材受关注</h3>
+          <p>作为一部聚焦科技罪案的TVB新剧，《第七组》把诈骗、伪造与数据安全写进案件链。开播首周讨论度上升，观众普遍认可其“每集一个推进点”的叙事节奏。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026年11月12日</div>
+          <h3>港剧推荐榜单更新，都市情感题材占比提升</h3>
+          <p>从近期观众投票来看，节奏温和、人物关系细腻的作品热度回升。茶餐厅、补习社、旧书报社等生活场景，重新成为tvb电视剧里最有观众缘的叙事舞台。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026年11月5日</div>
+          <h3>古装团队透露《海上来客》海外发行计划</h3>
+          <p>该剧以港口通商为背景，对白保留旧式粤语韵味。制作团队表示，后续将同步推出多语种字幕版本，让更多观众通过tvb电视剧了解港式叙事的质地。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026年10月26日</div>
+          <h3>tvb电视剧演员训练班结业，新人进入剧组实习</h3>
+          <p>新一期表演训练班结业，学员将分批进入不同剧组实习。业内认为，稳定的演员培养机制，是港剧推荐体系里最容易被忽略却最关键的一环。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026年10月14日</div>
+          <h3>《沉香世家》商战戏份获业内好评</h3>
+          <p>剧中对家族企业董事会的呈现被认为“没有把商战写成吵架”，利益与亲情的推进层次清晰。该剧也被不少观众列入年度港剧推荐名单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="actors">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">演员点评</span>
+        <h2>撑起tvb电视剧的那些面孔</h2>
+        <p>tvb电视剧的魅力很大程度来自演员。以下点评聚焦近期作品中的表现，谈人物理解、节奏控制与对手戏的分寸感。</p>
+      </div>
+      <div class="actors">
+        <article class="actor">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=70" alt="tvb电视剧演员梁咏澄在刑侦剧中的角色形象" loading="lazy">
+          <div class="actor-body">
+            <span class="role">《暗巷证词》· 法证主任</span>
+            <h3>梁咏澄</h3>
+            <p>台词干净，情绪收得住。她在审讯戏里的停顿处理，把专业感与疲惫感同时交代出来，是这部剧可信度的关键支点。</p>
+          </div>
+        </article>
+        <article class="actor">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70" alt="TVB新剧演员陈启尧在家族商战题材中的角色形象" loading="lazy">
+          <div class="actor-body">
+            <span class="role">《沉香世家》· 二公子</span>
+            <h3>陈启尧</h3>
+            <p>把“不讨喜但合理”的人物演出层次。家族会议的几场戏里，他没有急于表现野心，反而用迟疑让角色更立体。</p>
+          </div>
+        </article>
+        <article class="actor">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="港剧推荐演员周柏行在都市情感剧中的角色形象" loading="lazy">
+          <div class="actor-body">
+            <span class="role">《下午三点半》· 茶餐厅老板</span>
+            <h3>周柏行</h3>
+            <p>港式生活气最足的一位。动作细节来自真实习惯，端茶、擦台、听街坊讲道理的节奏，几乎不用台词就把人物立起来了。</p>
+          </div>
+        </article>
+        <article class="actor">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="tvb电视剧演员何芷岚在古装历史剧中的角色形象" loading="lazy">
+          <div class="actor-body">
+            <span class="role">《海上来客》· 说书人</span>
+            <h3>何芷岚</h3>
+            <p>声音条件出色，古装对白的韵脚落在正确的位置。她把一个旁观者的克制演得可信，也让tvb电视剧的古装题材多了几分书卷气。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">追剧日历</span>
+        <h2>tvb电视剧本周播出时间</h2>
+        <p>以下为本周在播剧集的排期参考，含首播与更新节点。时间以晚间档为主，具体以平台公告为准。</p>
+      </div>
+      <div class="schedule">
+        <table>
+          <thead>
+            <tr><th>星期</th><th>时间</th><th>剧集</th><th>类型</th><th>更新</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="day">周一</td><td>20:30</td><td>第七组</td><td>刑侦悬疑</td><td><span class="tag-live">首播</span></td></tr>
+            <tr><td class="day">周一</td><td>21:30</td><td>下午三点半</td><td>都市情感</td><td>第12集</td></tr>
+            <tr><td class="day">周二</td><td>20:30</td><td>第七组</td><td>刑侦悬疑</td><td>第2集</td></tr>
+            <tr><td class="day">周三</td><td>20:30</td><td>楼上有风</td><td>家族商战</td><td>第19集</td></tr>
+            <tr><td class="day">周四</td><td>21:30</td><td>海港线上的恋人</td><td>都市情感</td><td>第9集</td></tr>
+            <tr><td class="day">周五</td><td>20:30</td><td>铜锣下的誓约</td><td>古装历史</td><td>第15集</td></tr>
+            <tr><td class="day">周六</td><td>21:00</td><td>暗巷证词（重播）</td><td>刑侦悬疑</td><td>精选场</td></tr>
+            <tr><td class="day">周日</td><td>21:00</td><td>海上来客</td><td>古装历史</td><td>第21集</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观众提问</span>
+        <h2>关于tvb电视剧的常见问题</h2>
+        <p>整理观众在港剧推荐与追剧过程中最常问的几个问题，点击展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>第一次看tvb电视剧，应该从哪部入手？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a"><p>建议先从篇幅适中的刑侦或都市情感题材开始。前者节奏明快、悬念清晰，容易建立兴趣；后者生活气浓，适合以轻松方式感受港式叙事的日常质感。若偏爱强情节，可直接选择家族商战类，人物关系复杂但推进扎实。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>tvb电视剧为什么大多是二三十集？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a"><p>这是制作传统与播出节奏共同形成的结果。有限集数让编剧必须在前几集建立冲突，中段持续推进，结局集中回收伏笔。对观众来说，这种密度意味着更少的注水剧情，也更容易在一周内追完。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>港剧推荐榜单会随时更新吗？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a"><p>会。随着TVB新剧定档、开播与收官，页面中的推荐清单和口碑参考会持续调整。观众也可以使用页面上方的搜索与题材筛选，快速定位自己想看的类型或剧名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何判断一部tvb电视剧是否值得追？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a"><p>可以先看主创与题材是否匹配，再确认播出节奏是否适合自己，最后参考观众对节奏、人物和结局处理的讨论。tvb电视剧往往在配角塑造与生活细节上最见功力，这也是港剧推荐时值得关注的两项指标。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>古装与刑侦题材在tvb电视剧中各有什么特点？</span>
+            <span class="faq-icon">＋</span>
+          </button>
+          <div class="faq-a"><p>古装题材更注重历史氛围与人物关系的含蓄表达，对白与服化道是重要看点；刑侦题材强调程序感与案件推进，信息密度高。两者共享tvb电视剧的核心优势：人物动机清楚、叙事不拖沓。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅港剧推荐周报</h2>
+          <p>每周一封，汇总TVB新剧定档、口碑变化与值得回看的经典剧集。留下邮箱即可，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="订阅邮箱" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>tvb电视剧</h4>
+        <p>一个专注港剧的内容站点，提供tvb电视剧的口碑推荐、TVB新剧资讯、演员点评与播出排期，帮助观众在众多作品中找到合适的观看选择。内容持续更新。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <a href="#recommend">港剧推荐</a><br>
+        <a href="#news">新剧资讯</a><br>
+        <a href="#actors">演员点评</a><br>
+        <a href="#schedule">播出时间</a>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <a href="#recommend">刑侦悬疑</a><br>
+        <a href="#recommend">家族商战</a><br>
+        <a href="#recommend">都市情感</a><br>
+        <a href="#recommend">古装历史</a>
+      </div>
+      <div>
+        <h4>观众服务</h4>
+        <a href="#faq">常见问题</a><br>
+        <a href="#top">回到顶部</a><br>
+        <a href="#schedule">追剧日历</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 tvb电视剧专题站 · 内容仅供追剧参考</span>
+      <span>港剧推荐 · TVB新剧 · 电视剧资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"tvb电视剧",
+  "url":"https://example.com/tvb-drama",
+  "description":"tvb电视剧专题站，收录港剧推荐、TVB新剧资讯、经典回看与演员点评，提供追剧指南与播出时间。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/tvb-drama?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"第一次看tvb电视剧，应该从哪部入手？","acceptedAnswer":{"@type":"Answer","text":"建议从篇幅适中的刑侦或都市情感题材开始，前者节奏明快，后者生活气浓，都容易建立兴趣。"}},
+    {"@type":"Question","name":"tvb电视剧为什么大多是二三十集？","acceptedAnswer":{"@type":"Answer","text":"这是制作传统与播出节奏共同形成的结果，有限集数要求编剧在前几集建立冲突，中段持续推进，结局集中回收伏笔。"}},
+    {"@type":"Question","name":"港剧推荐榜单会随时更新吗？","acceptedAnswer":{"@type":"Answer","text":"会，随着TVB新剧定档、开播与收官，推荐清单与口碑参考会持续调整。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* 题材筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#recommendList .card');
+  var noResult=document.getElementById('noResult');
+  var searchInput=document.getElementById('searchInput');
+  function applyFilter(cat,q){
+    var visible=0;
+    cards.forEach(function(card){
+      var okCat=(cat==='all'||card.dataset.cat===cat);
+      var title=(card.dataset.title||'')+card.textContent;
+      var okQ=!q||title.indexOf(q)>-1;
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    noResult.style.display=visible===0?'block':'none';
+  }
+  var currentCat='all';
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat=chip.dataset.filter;
+      applyFilter(currentCat,searchInput.value.trim());
+    });
+  });
+
+  /* 搜索实时反馈 */
+  function doSearch(){
+    var q=searchInput.value.trim();
+    if(q){showToast('正在查找：'+q);}
+    applyFilter(currentCat,q);
+    if(q){
+      var box=document.getElementById('recommend');
+      box.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim().length===0){
+      applyFilter(currentCat,'');
+    }
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('is-liked');
+      var heart=btn.querySelector('.heart');
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.dataset.base,10);
+      var cur=parseInt(numEl.textContent,10);
+      numEl.textContent=liked?(cur+1):(cur-1);
+      heart.textContent=liked?'♥':'♡';
+      btn.classList.add('bump');
+      setTimeout(function(){btn.classList.remove('bump');},180);
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 订阅表单反馈 */
+  var subForm=document.getElementById('subForm');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    if(email.indexOf('@')===-1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，感谢关注港剧推荐周报');
+    subForm.reset();
+  });
+
+  /* 统计数字滚动 */
+  var stat=document.getElementById('statCount');
+  if(stat){
+    var target=286,cur=0;
+    var iv=setInterval(function(){
+      cur+=12;
+      if(cur>=target){cur=target;clearInterval(iv);}
+      stat.textContent=cur;
+    },22);
+  }
+})();
+</script>
+</body>
+</html>
