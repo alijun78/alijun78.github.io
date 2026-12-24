@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料718官网_资讯速览与专题专栏_黑料718官网社区入口</title>
+<meta name="description" content="黑料718官网为黑料718官方品牌站点，提供黑料718资讯速览、专题专栏、社区讨论与常见问题解答，帮助用户快速了解平台入口与内容更新动态。">
+<meta name="keywords" content="黑料718官网,黑料718,黑料718官网入口,黑料718官网社区">
+<meta name="author" content="黑料718官网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.heiliao718.example/">
+<meta property="og:title" content="黑料718官网_资讯速览与专题专栏_黑料718官网社区入口">
+<meta property="og:description" content="黑料718官网品牌站点，汇集黑料718资讯速览、专题专栏、社区互动与常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23122b4e'/%3E%3Ctext x='32' y='42' font-size='26' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%23ffb547'%3E718%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#122b4e;
+  --brand-2:#1d4e88;
+  --accent:#f5a623;
+  --accent-2:#e07b39;
+  --ink:#152033;
+  --ink-2:#3d4a5e;
+  --line:#dbe3ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#12876a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,43,78,.09);
+  --shadow-lg:0 14px 40px rgba(18,43,78,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 10px 0}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.25rem;font-weight:800;color:var(--brand);letter-spacing:.5px;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:var(--accent);display:grid;place-items:center;
+  font-size:.82rem;font-weight:800;letter-spacing:.5px;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  width:44px;height:44px;border-radius:11px;font-size:1.3rem;cursor:pointer;
+}
+.primary-nav ul{
+  display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;align-items:center;
+}
+.primary-nav a{
+  color:var(--ink-2);font-weight:600;font-size:.96rem;padding:.35rem .1rem;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.primary-nav a:hover,.primary-nav a[aria-current="true"]{
+  color:var(--brand);border-color:var(--accent);text-decoration:none;
+}
+.header-cta{
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:#3a2200;font-weight:700;padding:.55rem 1.1rem;border-radius:999px;
+  font-size:.92rem;box-shadow:0 4px 14px rgba(245,166,35,.4);
+}
+.header-cta:hover{text-decoration:none;filter:brightness(1.05)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 480px at 82% -10%,rgba(245,166,35,.22),transparent 62%),
+    linear-gradient(160deg,#122b4e 0%,#1d4e88 58%,#256fb8 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 60%;
+  width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:1.03rem;color:#dce8f7;max-width:36rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1.5px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2200;box-shadow:0 8px 22px rgba(245,166,35,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div{min-width:110px}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--accent);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#c7d8ee}
+.hero-visual{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:.9rem;box-shadow:var(--shadow-lg);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:46rem;margin-bottom:1.9rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2.05rem);margin:0 0 .6rem;line-height:1.34}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* quick filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  padding:1rem;margin-bottom:1.5rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:360px}
+.search-box input{
+  flex:1;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fbfdff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(29,78,136,.12)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:0 1.1rem;
+  font-weight:700;font-size:.9rem;cursor:pointer;
+}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin:.2rem 0 1.1rem}
+
+/* news grid */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd0e8}
+.card-thumb{position:relative;overflow:hidden;background:#e8eef7}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-cat{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,43,78,.86);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.5}
+.card-body h3 a{color:var(--ink)}
+.card-body h3 a:hover{color:var(--brand-2)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:#7c8899}
+.card-actions{display:flex;gap:.5rem;align-items:center}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.28rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fff4e2;border-color:var(--accent);color:#a05a04}
+.mini-btn.saved{background:#e9f5f1;border-color:var(--ok);color:var(--ok)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.feature-ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e9f0fb,#d6e4f8);color:var(--brand-2);
+  font-size:1.3rem;margin-bottom:.85rem;
+}
+.feature h3{font-size:1.05rem;margin:0 0 .45rem}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:step}
+.step{background:linear-gradient(160deg,#fff,#f2f7fd);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:rgba(29,78,136,.28);line-height:1;display:block;margin-bottom:.5rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split ul{padding-left:1.1rem;margin:.9rem 0 0;color:var(--ink-2);font-size:.94rem}
+.split li{margin-bottom:.45rem}
+.quote{
+  border-left:4px solid var(--accent);background:#fffaef;padding:.9rem 1.1rem;border-radius:0 12px 12px 0;
+  color:#6b4a12;font-size:.94rem;margin-top:1.1rem;
+}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fafd}
+.faq-q .chev{flex:0 0 auto;transition:transform .25s;color:var(--brand-2);font-size:1.1rem}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* subscription */
+.subscribe{
+  background:linear-gradient(150deg,#122b4e,#1d4e88);color:#fff;border-radius:20px;
+  padding:2.4rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.subscribe h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.subscribe p{margin:0;color:#cfe0f4;font-size:.95rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:999px;border:0;font-size:.94rem;font-family:inherit;
+}
+.sub-form input:focus{outline:3px solid var(--accent)}
+.sub-form button{
+  border:0;border-radius:999px;padding:.75rem 1.5rem;font-weight:800;font-size:.94rem;cursor:pointer;
+  background:var(--accent);color:#3a2200;transition:transform .18s;
+}
+.sub-form button:hover{transform:translateY(-2px)}
+.sub-msg{flex-basis:100%;font-size:.86rem;color:#ffe3b3;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0e2340;color:#b9cbe3;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.site-footer a{color:#b9cbe3}
+.site-footer a:hover{color:var(--accent)}
+.footer-about p{font-size:.9rem;margin:.4rem 0 0}
+.footer-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;font-size:1.1rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8fa6c2;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .25s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.split,.subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero{padding:3.2rem 0 2.8rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid;place-items:center}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .primary-nav.open{max-height:340px}
+  .primary-nav ul{flex-direction:column;align-items:flex-start;gap:0;padding:.6rem 1rem 1rem}
+  .primary-nav li{width:100%}
+  .primary-nav a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--line);width:100%}
+  .header-cta{display:none}
+  .hero-stats{gap:1rem}
+  .hero-stats div{min-width:86px}
+  section{padding:2.5rem 0}
+  .subscribe{padding:1.8rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑料718官网首页">
+      <span class="logo-mark" aria-hidden="true">718</span>
+      黑料718官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航" aria-expanded="false" aria-controls="primaryNav">☰</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#news" aria-current="true">资讯速览</a></li>
+        <li><a href="#features">栏目特色</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#ffce7d">官方品牌站点</span>
+        <h1>黑料718官网：<span>资讯速览与专题专栏</span>的一站式入口</h1>
+        <p class="lead">黑料718官网聚合每日热点速览、专题专栏与社区讨论，以清晰的栏目结构与稳定的访问体验，为长期关注内容更新的用户提供可靠参考。本页汇总平台入口说明、内容分类与常见疑问。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#news">查看最新速览</a>
+          <a class="btn btn-ghost" href="#guide">了解使用指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>主题专栏方向</span></div>
+          <div><strong>24h</strong><span>内容滚动更新</span></div>
+          <div><strong>1200+</strong><span>累计收录条目</span></div>
+          <div><strong>4.7</strong><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="黑料718官网资讯编辑室的工作场景，多块屏幕同步展示专题栏目内容" loading="eager" width="900" height="620">
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯速览</span>
+        <h2>黑料718官网每日内容速览</h2>
+        <p>按主题标签筛选或输入关键字即时过滤，快速定位你想看的黑料718官网条目。点击卡片上的点赞与收藏，可留下你的个人浏览轨迹。</p>
+      </div>
+
+      <div class="panel toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="主题标签筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="事件">事件</button>
+          <button class="tag-btn" data-tag="人物">人物</button>
+          <button class="tag-btn" data-tag="解析">解析</button>
+          <button class="tag-btn" data-tag="社区">社区</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="skip-link">搜索速览条目</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：专栏、社区" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 条速览内容。</p>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="card" data-tag="事件" data-title="黑料718官网年度专题回顾 事件梳理">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=700&q=70" alt="黑料718官网年度专题回顾的排版稿件，桌面摆放着时间线便签" loading="lazy" width="700" height="440">
+            <span class="card-cat">事件</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">黑料718官网年度专题回顾：全年热点事件脉络梳理</a></h3>
+            <p>以时间线方式回看全年关注焦点，说明每个阶段的讨论重点与舆论走向，帮助新用户快速建立整体认知。</p>
+            <div class="card-meta">
+              <span>2026-12-18</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" data-count="128">👍 <span class="like-num">128</span></button>
+                <button class="mini-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人物" data-title="黑料718官网人物档案 专栏作者群像">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="黑料718官网专栏作者围坐讨论选题的会议画面" loading="lazy" width="700" height="440">
+            <span class="card-cat">人物</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">专栏作者群像：黑料718官网内容团队的写作分工</a></h3>
+            <p>介绍速览组、深度组与校对组三类角色的职责边界，解析一篇条目从选题到上线平均耗时约五小时。</p>
+            <div class="card-meta">
+              <span>2026-12-15</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" data-count="96">👍 <span class="like-num">96</span></button>
+                <button class="mini-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="解析" data-title="黑料718官网栏目结构解析">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=700&q=70" alt="黑料718官网栏目结构图解，白板上贴满分类卡片" loading="lazy" width="700" height="440">
+            <span class="card-cat">解析</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">栏目结构解析：速览、专栏与档案如何互相衔接</a></h3>
+            <p>拆解三大内容模块的关系：速览负责时效、专栏负责深度、档案负责归档，形成完整的查阅闭环。</p>
+            <div class="card-meta">
+              <span>2026-12-11</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" data-count="74">👍 <span class="like-num">74</span></button>
+                <button class="mini-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社区" data-title="黑料718官网社区讨论规范">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="用户在黑料718官网社区讨论区交流条目的侧影" loading="lazy" width="700" height="440">
+            <span class="card-cat">社区</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">社区讨论规范更新：如何让黑料718官网的交流更有价值</a></h3>
+            <p>新增引用标注与来源说明要求，鼓励理性表达；同步开放评论折叠与展开功能，减少长帖对阅读的干扰。</p>
+            <div class="card-meta">
+              <span>2026-12-08</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" data-count="112">👍 <span class="like-num">112</span></button>
+                <button class="mini-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="解析" data-title="黑料718官网移动端访问体验解析">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=700&q=70" alt="手机竖屏浏览黑料718官网移动版页面的特写" loading="lazy" width="700" height="440">
+            <span class="card-cat">解析</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">移动端访问体验解析：响应式布局背后的取舍</a></h3>
+            <p>从折叠导航、弹性图片到网格重排，说明在窄屏环境下黑料718官网如何保证信息密度与可读性平衡。</p>
+            <div class="card-meta">
+              <span>2026-12-04</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" data-count="58">👍 <span class="like-num">58</span></button>
+                <button class="mini-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="事件" data-title="黑料718官网冬季主题策划">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="冬季主题策划封面，夜色下的城市与黑料718官网标识水印" loading="lazy" width="700" height="440">
+            <span class="card-cat">事件</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">冬季主题策划上线：黑料718官网的年末内容安排</a></h3>
+            <p>公布年末四周发布节奏，包含三场线上问答与两组专题合辑，并留出一周用于用户参与式选题。</p>
+            <div class="card-meta">
+              <span>2026-11-29</span>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" data-count="143">👍 <span class="like-num">143</span></button>
+                <button class="mini-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:#ffffff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">栏目特色</span>
+        <h2>黑料718官网的四个内容支点</h2>
+        <p>围绕“看得懂、找得到、信得过、留得住”四个目标，黑料718官网把内容生产与浏览体验拆解为可执行的细节。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">◆</div>
+          <h3>结构清晰的速览</h3>
+          <p>每条速览控制在三百字以内，先给结论再给依据，配合标签与日期，便于在碎片时间里完成快速阅读。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">◎</div>
+          <h3>可追溯的专栏</h3>
+          <p>深度专栏标注发布时间、作者与资料来源，重要条目保留修订记录，读者可以查看观点变化的全过程。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">▲</div>
+          <h3>克制的社区互动</h3>
+          <p>评论默认折叠，点击后展开；点赞与收藏状态本地保存，减少无效打扰，把注意力留给真正关心的内容。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">■</div>
+          <h3>轻量的访问体验</h3>
+          <p>首屏图片延迟加载，移动端导航折叠，页面在弱网环境下仍可完成主要阅读任务，降低等待带来的流失。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用指引</span>
+        <h2>四步完成黑料718官网的日常浏览</h2>
+        <p>第一次访问不必查看额外教程，按下面的顺序操作即可覆盖绝大多数使用场景。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认入口</h3>
+          <p>从黑料718官网首页进入，导航栏在窄屏下点击右上角按钮展开，五个栏目锚点均可直达。</p>
+        </div>
+        <div class="step">
+          <h3>按标签筛选</h3>
+          <p>在速览区选择事件、人物、解析或社区标签，列表会即时刷新；切换回“全部”可恢复完整内容。</p>
+        </div>
+        <div class="step">
+          <h3>关键字检索</h3>
+          <p>搜索框支持标题即时过滤，输入“专栏”“社区”等词后按回车，页面会提示当前匹配的条目数量。</p>
+        </div>
+        <div class="step">
+          <h3>保留阅读痕迹</h3>
+          <p>点击点赞或收藏按钮即可记录偏好，状态在本次会话内持续保留，方便稍后回到同一批条目。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="background:#ffffff;border-block:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">品牌介绍</span>
+        <h2>黑料718官网想做的事，比“聚合”更具体</h2>
+        <p>黑料718官网定位于内容型品牌站点，坚持“事实优先、来源可查、表达克制”的编辑原则。我们不追求滚动速度，而是把每一条内容的来路与去向讲清楚：它从哪里来、由谁整理、依据是什么、是否有更新。</p>
+        <ul>
+          <li>编辑原则：先核实再发布，存疑条目标注待验证状态。</li>
+          <li>内容节奏：工作日每日两轮更新，周末以专栏为主。</li>
+          <li>读回机制：重要条目保留修订说明，读者可见版本差异。</li>
+          <li>互动底线：社区讨论需注明信息来源，禁止人身攻击。</li>
+        </ul>
+        <p class="quote">我们相信，一个品牌站点的价值不在于页面有多花哨，而在于用户第二次打开时，能否依然放心地读完一整段文字。</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="黑料718官网内容审核与校对环节的团队成员协作场景" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于黑料718官网的高频疑问</h2>
+        <p>以下问题汇总自访问与反馈记录，若仍有疑问，可通过页面底部的订阅入口留下联系方式。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">黑料718官网的内容多久更新一次？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>工作日通常安排两轮集中更新，分别为上午与傍晚，周末以专题专栏和长文为主。遇到热点集中出现时，速览区会增加临时条目，并在页面右上角标注更新时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">速览区和专栏区的区别是什么？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>速览区强调时效与可扫读，单条篇幅短、结论靠前；专栏区强调背景与脉络，会交代时间线、争议点与后续走向，适合希望深入了解的读者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏会同步到账号吗？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>本页面展示的点赞数与收藏状态属于前端交互反馈，会在当前会话内保持可见变化。正式账号体系的同步能力将随下一次版本更新开放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机上浏览会不会加载很慢？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面采用响应式布局与图片延迟加载，首屏仅加载必要资源；窄屏下导航折叠、网格自动重排，主要阅读流程在弱网下也能完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向黑料718官网提交内容线索？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可通过底部订阅入口留下邮箱并注明“线索”，编辑会在核实后回复。提交时请附上可查证的原始链接与时间，便于校对组判断来源可靠度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅黑料718官网内容更新</h2>
+          <p>留下邮箱，第一时间收到每轮速览与专题上线的提醒。我们只在有实质更新时发送，不提供无关推送。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <label for="subEmail" class="skip-link">订阅邮箱</label>
+          <input id="subEmail" type="email" placeholder="请输入常用邮箱" required>
+          <button type="submit">立即订阅</button>
+          <span class="sub-msg" id="subMsg" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">718</span> 黑料718官网</div>
+        <p>黑料718官网是面向长期关注内容更新的用户的内容型品牌站点，提供资讯速览、专题专栏、社区讨论与档案归档四类服务。</p>
+      </div>
+      <div>
+        <h3>页面栏目</h3>
+        <ul>
+          <li><a href="#news">资讯速览</a></li>
+          <li><a href="#features">栏目特色</a></li>
+          <li><a href="#guide">使用指引</a></li>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>事件脉络梳理</li>
+          <li>人物档案速写</li>
+          <li>栏目结构解析</li>
+          <li>社区讨论规范</li>
+          <li>移动端体验说明</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>内容线索：editor@heiliao718.example</li>
+          <li>合作咨询：hello@heiliao718.example</li>
+          <li>更新记录：每周一发布</li>
+          <li>服务时间：工作日 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑料718官网 · 保留全部权利</span>
+      <span>本站内容整理自公开信息，仅作阅读参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.primary-nav a'));
+  function updateNav(){
+    var scrollY = window.scrollY + 120;
+    var currentId = '';
+    navLinks.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= scrollY) currentId = id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + currentId) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', updateNav, {passive:true});
+  updateNav();
+
+  /* 标签筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var currentTag = 'all';
+  var currentKeyword = '';
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var emptyTip = null;
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = card.getAttribute('data-title') || '';
+      var text = title + ' ' + card.textContent;
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var keyOk = !currentKeyword || text.indexOf(currentKeyword) !== -1;
+      if(tagOk && keyOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    var label = currentTag === 'all' ? '全部' : '“' + currentTag + '”';
+    var tail = currentKeyword ? '，关键词“' + currentKeyword + '”' : '';
+    filterNote.textContent = '当前筛选：' + label + tail + '，共匹配 ' + visible + ' 条速览内容。';
+    if(visible === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('div');
+        emptyTip.className = 'empty-tip';
+        emptyTip.textContent = '没有找到匹配的速览条目，试试更换标签或缩短关键词。';
+        document.getElementById('newsGrid').appendChild(emptyTip);
+      }
+      emptyTip.style.display = '';
+    } else if(emptyTip){
+      emptyTip.style.display = 'none';
+    }
+  }
+
+  document.getElementById('tagBar').addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    Array.prototype.forEach.call(this.querySelectorAll('.tag-btn'), function(b){
+      b.classList.remove('active');
+    });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentKeyword = searchInput.value.trim();
+    applyFilter();
+    if(currentKeyword){
+      toast('已按“' + currentKeyword + '”过滤速览条目');
+    } else {
+      toast('已显示全部速览条目');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '' && currentKeyword !== ''){
+      currentKeyword = '';
+      applyFilter();
+    }
+  });
+
+  /* 点赞 / 收藏 状态切换 */
+  function bindCardActions(root){
+    root.addEventListener('click', function(e){
+      var likeBtn = e.target.closest('.like-btn');
+      if(likeBtn){
+        var numEl = likeBtn.querySelector('.like-num');
+        var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+        var liked = likeBtn.classList.toggle('liked');
+        if(liked){
+          numEl.textContent = base + 1;
+          likeBtn.setAttribute('aria-pressed','true');
+          toast('已点赞，感谢你的反馈');
+        } else {
+          numEl.textContent = base;
+          likeBtn.setAttribute('aria-pressed','false');
+          toast('已取消点赞');
+        }
+        return;
+      }
+      var saveBtn = e.target.closest('.save-btn');
+      if(saveBtn){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        toast(saved ? '已加入收藏列表' : '已取消收藏');
+      }
+    });
+  }
+  bindCardActions(document.getElementById('newsGrid'));
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var opened = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', opened ? 'true' : 'false');
+  });
+
+  /* 订阅表单前端反馈 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('subMsg');
+    if(!email || email.indexOf('@') === -1){
+      msg.textContent = '请填写有效的邮箱地址后再提交。';
+      return;
+    }
+    msg.textContent = '订阅成功，更新提醒已绑定到 ' + email;
+    toast('订阅成功，感谢关注黑料718官网');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "黑料718官网",
+      "url": "https://www.heiliao718.example/",
+      "inLanguage": "zh-CN",
+      "description": "黑料718官网品牌站点，提供资讯速览、专题专栏、社区讨论与常见问题解答。",
+      "publisher": { "@id": "https://www.heiliao718.example/#brand" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.heiliao718.example/#brand",
+      "name": "黑料718官网",
+      "url": "https://www.heiliao718.example/",
+      "description": "内容型品牌站点，坚持事实优先、来源可查、表达克制的编辑原则。",
+      "foundingDate": "2021-03-18",
+      "email": "hello@heiliao718.example"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "黑料718官网的内容多久更新一次？",
+          "acceptedAnswer": { "@type": "Answer", "text": "工作日通常安排两轮集中更新，周末以专题专栏和长文为主。" }
+        },
+        {
+          "@type": "Question",
+          "name": "速览区和专栏区的区别是什么？",
+          "acceptedAnswer": { "@type": "Answer", "text": "速览区强调时效与可扫读，专栏区强调背景与脉络，适合希望深入了解的读者。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
